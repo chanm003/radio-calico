@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Calico - HLS Stream Player</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <img src="/RadioCalicoLogoTM.png" alt="Radio Calico Logo" class="logo">
+            <h1 class="site-title">Radio Calico</h1>
+        </div>
+    </header>
+
+    <div class="player-container">
+        <div class="status" id="status">Ready to play</div>
+
+        <div class="elapsed-time" id="elapsedTime">00:00:00</div>
+
+        <div class="audio-controls-wrapper">
+            <audio id="audioPlayer" class="audio-player" controls></audio>
+        </div>
+
+        <div class="controls">
+            <button id="playBtn">Play</button>
+            <button id="stopBtn">Stop</button>
+        </div>
+
+        <div class="volume-control">
+            <label for="volumeSlider">Volume</label>
+            <input type="range" id="volumeSlider" min="0" max="100" value="80">
+            <span id="volumeValue">80%</span>
+        </div>
+
+        <div class="now-playing">
+            <h2>Now Playing</h2>
+            <div class="current-track" id="currentTrack">
+                <div class="album-art-container">
+                    <img id="albumArt" class="album-art" src="/api/cover" alt="Album Art">
+                    <div class="year-badge" id="yearBadge">1983</div>
+                </div>
+                <div class="track-info">
+                    <div class="artist">Loading...</div>
+                    <div class="title"></div>
+                    <div class="album-info"></div>
+                    <div class="quality-info">
+                        <div id="sourceQuality">Source quality: 16-bit 44.1kHz</div>
+                        <div id="streamQuality">Stream quality: 48kHz FLAC / HLS Lossless</div>
+                    </div>
+                    <div class="rating-section">
+                        <span class="rating-label">Rate this track:</span>
+                        <button class="rating-btn" id="thumbsUpBtn" onclick="rateSong('up')">
+                            👍 <span class="rating-count" id="thumbsUpCount">0</span>
+                        </button>
+                        <button class="rating-btn" id="thumbsDownBtn" onclick="rateSong('down')">
+                            👎 <span class="rating-count" id="thumbsDownCount">0</span>
+                        </button>
+                    </div>
+                    <div class="custom-player">
+                        <button class="play-pause-btn" id="customPlayBtn">▶</button>
+                        <span class="time-display" id="timeDisplay">0:00 / Live</span>
+                        <span class="volume-icon">🔊</span>
+                        <input type="range" class="volume-slider" id="customVolumeSlider" min="0" max="100" value="80">
+                    </div>
+                    <audio id="audioPlayer" style="display: none;"></audio>
+                </div>
+            </div>
+        </div>
+
+        <div class="recently-played">
+            <h2>Previous tracks:</h2>
+            <ul class="track-list" id="trackList">
+                <li class="track-item">Loading recent tracks...</li>
+            </ul>
+            <div class="last-update">
+                <span class="update-indicator"></span>
+                <span id="lastUpdateText">Checking for updates...</span>
+            </div>
+        </div>
+
+        <div class="stream-info">
+            <div class="info-row">
+                <span class="info-label">Stream Format:</span>
+                <span class="info-value">HLS (HTTP Live Streaming)</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Stream URL:</span>
+                <span class="info-value">
+                    <a href="https://d3d4yli4hf5bmh.cloudfront.net/hls/live.m3u8" target="_blank">
+                        d3d4yli4hf5bmh.cloudfront.net/hls/live.m3u8
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Radio Calico - 24-bit / 48 kHz Lossless Audio</p>
+        <p style="margin-top: 8px; font-size: 0.8125rem;">Ad-free, data-free, subscription-free</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="/app.js"></script>
+</body>
+</html>

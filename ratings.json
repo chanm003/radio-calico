@@ -1,0 +1,47 @@
+{
+  "ratings": {
+    "UmloYW5uYXxSZWhhYg": {
+      "up": 1,
+      "down": 0,
+      "artist": "Rihanna",
+      "title": "Rehab"
+    },
+    "RGVsIFdhdGVyIEdhcHxIb3cgVG8gTGl2ZQ": {
+      "up": 0,
+      "down": 1,
+      "artist": "Del Water Gap",
+      "title": "How To Live"
+    },
+    "VGhlIFB1c3N5Y2F0IERvbGxzfFdoZW4gSSBHcm93IFVw": {
+      "up": 1,
+      "down": 0,
+      "artist": "The Pussycat Dolls",
+      "title": "When I Grow Up"
+    },
+    "RHVhIExpcGF8QnJlYWsgTXkgSGVhcnQ": {
+      "up": 0,
+      "down": 1,
+      "artist": "Dua Lipa",
+      "title": "Break My Heart"
+    },
+    "UmljayBTcHJpbmdmaWVsZHxKZXNzaWUncyBHaXJs": {
+      "up": 0,
+      "down": 1,
+      "artist": "Rick Springfield",
+      "title": "Jessie's Girl"
+    }
+  },
+  "userVotes": {
+    "45c82164-8dd7-41eb-9e1a-3bbf78f0bfd4": {
+      "UmloYW5uYXxSZWhhYg": "up",
+      "RGVsIFdhdGVyIEdhcHxIb3cgVG8gTGl2ZQ": "down"
+    },
+    "23ffc79d-f27d-4880-945d-00eb73f02330": {
+      "VGhlIFB1c3N5Y2F0IERvbGxzfFdoZW4gSSBHcm93IFVw": "up",
+      "RHVhIExpcGF8QnJlYWsgTXkgSGVhcnQ": "down"
+    },
+    "313149d4-74f9-486e-a47c-bc01c8b5e770": {
+      "UmljayBTcHJpbmdmaWVsZHxKZXNzaWUncyBHaXJs": "down"
+    }
+  }
+}
